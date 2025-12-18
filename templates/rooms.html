@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+
+{% block title %}艙房介紹 - MARS HAVEN 火星驛站{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>艙房介紹</h1>
+    <p>體驗星際旅宿的未來生活</p>
+</section>
+
+<section class="rooms">
+    <div class="container">
+        <div class="room-card">
+            <div class="room-image room-explorer">
+                <span class="room-badge">入門首選</span>
+                <div class="room-icon">&#128640;</div>
+            </div>
+            <div class="room-info">
+                <h3>探索者艙 Explorer Pod</h3>
+                <p class="room-size">艙房空間：20平方公尺</p>
+                <p class="room-description">靈感來自早期火星探測艙的緊湊設計，配備模擬艙窗展示火星日出日落的循環景觀。適合獨行探索者或雙人旅客，體驗最純粹的星際生活。</p>
+                <ul class="room-amenities">
+                    <li>模擬艙窗顯示系統</li>
+                    <li>零重力睡眠艙</li>
+                    <li>個人AI助理</li>
+                    <li>太空淋浴系統</li>
+                    <li>氣候控制系統</li>
+                    <li>博物館通行證</li>
+                </ul>
+                <div class="room-price">
+                    <span class="price">MC 2,800</span>
+                    <span class="per-night">/ 每火星日</span>
+                </div>
+                <a href="/contact" class="btn-secondary">預約艙房</a>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <div class="room-image room-pioneer">
+                <span class="room-badge">熱門</span>
+                <div class="room-icon">&#127756;</div>
+            </div>
+            <div class="room-info">
+                <h3>開拓者艙 Pioneer Suite</h3>
+                <p class="room-size">艙房空間：40平方公尺</p>
+                <p class="room-description">寬敞的雙層艙房設計，上層為觀景休憩區，下層為舒適睡眠空間。配備360度全景火星地表投影，彷彿置身於火星荒野之中。</p>
+                <ul class="room-amenities">
+                    <li>360度全景投影</li>
+                    <li>雙層空間設計</li>
+                    <li>專屬AI管家</li>
+                    <li>太空膠囊浴室</li>
+                    <li>迷你太空廚房</li>
+                    <li>VIP博物館導覽</li>
+                </ul>
+                <div class="room-price">
+                    <span class="price">MC 5,500</span>
+                    <span class="per-night">/ 每火星日</span>
+                </div>
+                <a href="/contact" class="btn-secondary">預約艙房</a>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <div class="room-image room-colony">
+                <span class="room-badge">家庭推薦</span>
+                <div class="room-icon">&#128106;</div>
+            </div>
+            <div class="room-info">
+                <h3>殖民者艙 Colony Module</h3>
+                <p class="room-size">艙房空間：65平方公尺</p>
+                <p class="room-description">專為移民家庭設計的多功能居住模組，包含獨立起居室、兒童活動區與多個睡眠艙。讓全家在星際旅途中也能擁有家的溫暖。</p>
+                <ul class="room-amenities">
+                    <li>多睡眠艙配置</li>
+                    <li>兒童互動學習區</li>
+                    <li>家庭娛樂系統</li>
+                    <li>獨立餐飲空間</li>
+                    <li>家庭AI助理</li>
+                    <li>私人博物館導覽</li>
+                </ul>
+                <div class="room-price">
+                    <span class="price">MC 8,800</span>
+                    <span class="per-night">/ 每火星日</span>
+                </div>
+                <a href="/contact" class="btn-secondary">預約艙房</a>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <div class="room-image room-commander">
+                <span class="room-badge">頂級奢華</span>
+                <div class="room-icon">&#11088;</div>
+            </div>
+            <div class="room-info">
+                <h3>指揮官艙 Commander Deck</h3>
+                <p class="room-size">艙房空間：120平方公尺</p>
+                <p class="room-description">位於驛站最高層的頂級艙房，擁有真實火星地表全景視野。內部複刻了歷史上第一位火星指揮官的生活空間，並珍藏多件原始文物。</p>
+                <ul class="room-amenities">
+                    <li>真實火星景觀窗</li>
+                    <li>歷史文物收藏區</li>
+                    <li>私人觀景天文台</li>
+                    <li>頂級再生水療系統</li>
+                    <li>24小時專屬管家</li>
+                    <li>博物館館長私人導覽</li>
+                </ul>
+                <div class="room-price">
+                    <span class="price">MC 25,000</span>
+                    <span class="per-night">/ 每火星日</span>
+                </div>
+                <a href="/contact" class="btn-secondary">預約艙房</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="room-note">
+    <div class="container">
+        <p><strong>注意事項：</strong>MC（Mars Credit）為火星通用貨幣，可於入住時以地球貨幣兌換。所有艙房均含早餐、博物館基本通行權與火星標準生命維持系統。</p>
+    </div>
+</section>
+{% endblock %}

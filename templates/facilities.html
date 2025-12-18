@@ -1,0 +1,162 @@
+{% extends "base.html" %}
+
+{% block title %}博物館與設施 - MARS HAVEN 火星驛站{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>博物館與設施</h1>
+    <p>探索人類文明的星際足跡</p>
+</section>
+
+<section class="museum-main">
+    <div class="container">
+        <div class="museum-intro">
+            <p class="section-label">MARS MUSEUM</p>
+            <h2>火星博物館</h2>
+            <p class="intro-text">火星博物館是 MARS HAVEN 的靈魂所在，收藏了人類火星探索史上最珍貴的文物、科學儀器與藝術創作。在這裡，每一件展品都是一段故事，每一個角落都是歷史的見證。</p>
+        </div>
+
+        <div class="exhibition-grid">
+            <div class="exhibition-card featured">
+                <div class="exhibition-icon">&#128752;</div>
+                <h3>登陸艙展區</h3>
+                <p class="exhibition-subtitle">The Landing Module Gallery</p>
+                <p>展出人類第一艘成功著陸火星的登陸艙原件。這艘承載著人類勇氣與夢想的載具，完整保存了當年的控制面板、生命維持系統與太空人的個人物品。</p>
+                <div class="exhibition-highlight">
+                    <span>鎮館之寶</span>
+                </div>
+            </div>
+
+            <div class="exhibition-card">
+                <div class="exhibition-icon">&#129704;</div>
+                <h3>火星碎片收藏</h3>
+                <p class="exhibition-subtitle">Martian Fragments Collection</p>
+                <p>來自火星各區域的地表碎片與岩石樣本，包含珍貴的火星隕石、古老河床沉積物，以及可能含有微生物痕跡的特殊礦石。</p>
+            </div>
+
+            <div class="exhibition-card">
+                <div class="exhibition-icon">&#129302;</div>
+                <h3>採樣機與探測設備</h3>
+                <p class="exhibition-subtitle">Rovers & Sampling Equipment</p>
+                <p>從早期的好奇號到最新的智慧採樣系統，展示人類如何逐步揭開火星的神秘面紗。互動展區讓您親手操作複刻版採樣機械臂。</p>
+            </div>
+
+            <div class="exhibition-card">
+                <div class="exhibition-icon">&#127912;</div>
+                <h3>AI藝術品特展</h3>
+                <p class="exhibition-subtitle">AI Art Exhibition</p>
+                <p>由火星驛站AI系統創作的藝術品，融合人類文明記憶與機器想像。這些作品探討移民、身份認同、文明延續等深刻主題，每件都獨一無二。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="night-tour-section">
+    <div class="container">
+        <div class="night-tour-content">
+            <div class="night-tour-text">
+                <p class="section-label">NIGHT EXPERIENCE</p>
+                <h2>&#127769; 夜間AI導覽</h2>
+                <p class="tour-highlight">每晚20:00，一場穿越時空的沉浸式體驗</p>
+                <p>當驛站的燈光轉為星空模式，博物館將變身為一座活的歷史劇場。由先進AI導覽系統 ARIA（Artificial Retrospective Intelligence Assistant）帶領您：</p>
+                <ul class="tour-features">
+                    <li>全息投影重現人類首次登陸火星的歷史時刻</li>
+                    <li>與模擬歷史人物對話，聆聽他們的故事</li>
+                    <li>體驗早期移民者的生活困境與希望</li>
+                    <li>參與互動式時間線探索</li>
+                </ul>
+                <div class="tour-info">
+                    <div class="info-block">
+                        <span class="info-label">導覽時間</span>
+                        <span class="info-value">每晚 20:00</span>
+                    </div>
+                    <div class="info-block">
+                        <span class="info-label">體驗時長</span>
+                        <span class="info-value">約90分鐘</span>
+                    </div>
+                    <div class="info-block">
+                        <span class="info-label">費用</span>
+                        <span class="info-value">房客免費</span>
+                    </div>
+                </div>
+            </div>
+            <div class="night-tour-visual">
+                <div class="hologram-effect">
+                    <div class="hologram-ring"></div>
+                    <div class="hologram-ring"></div>
+                    <div class="hologram-ring"></div>
+                    <div class="ai-core">ARIA</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="facilities">
+    <div class="container">
+        <p class="section-label">STATION FACILITIES</p>
+        <h2 class="section-title">驛站設施</h2>
+        <div class="facilities-grid">
+            <div class="facility-card">
+                <div class="facility-icon">&#127869;</div>
+                <h3>星塵餐廳</h3>
+                <p>提供地球與火星融合料理，使用本地水耕農場的新鮮食材。體驗在紅色星球上品嚐家鄉味的獨特感受。</p>
+                <div class="facility-hours">
+                    <strong>營業時間：</strong><br>
+                    06:00 - 22:00（火星標準時）
+                </div>
+            </div>
+
+            <div class="facility-card">
+                <div class="facility-icon">&#127756;</div>
+                <h3>觀景穹頂</h3>
+                <p>位於驛站頂層的透明穹頂，可360度欣賞火星地表與星空。配備高倍率望遠鏡，能觀測地球與其他行星。</p>
+                <div class="facility-hours">
+                    <strong>開放時間：</strong><br>
+                    全天候開放
+                </div>
+            </div>
+
+            <div class="facility-card">
+                <div class="facility-icon">&#128171;</div>
+                <h3>低重力健身區</h3>
+                <p>專為火星重力環境設計的運動設施，幫助旅客維持身體機能。包含低重力跑步機、阻力訓練系統與瑜伽空間。</p>
+                <div class="facility-hours">
+                    <strong>開放時間：</strong><br>
+                    05:00 - 23:00
+                </div>
+            </div>
+
+            <div class="facility-card">
+                <div class="facility-icon">&#128167;</div>
+                <h3>再生水療中心</h3>
+                <p>使用先進水循環技術的療癒空間，提供太空浴、礦物質浸泡與放鬆按摩。在火星上體驗地球般的水療享受。</p>
+                <div class="facility-hours">
+                    <strong>開放時間：</strong><br>
+                    09:00 - 21:00（需預約）
+                </div>
+            </div>
+
+            <div class="facility-card">
+                <div class="facility-icon">&#128218;</div>
+                <h3>人類記憶圖書館</h3>
+                <p>收藏人類文明的數位化記憶，從古老經典到當代創作。配備沉浸式閱讀艙，讓您在星際間閱讀人類的故事。</p>
+                <div class="facility-hours">
+                    <strong>開放時間：</strong><br>
+                    24小時開放
+                </div>
+            </div>
+
+            <div class="facility-card">
+                <div class="facility-icon">&#128640;</div>
+                <h3>地表探險中心</h3>
+                <p>提供火星地表探險行程，由專業嚮導帶領探索周邊地形。含太空衣租借、交通接駁與安全訓練。</p>
+                <div class="facility-hours">
+                    <strong>探險時段：</strong><br>
+                    每日 08:00 / 14:00 出發
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

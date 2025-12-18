@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>艙房介紹 - MARS HAVEN 火星驛站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">MARS HAVEN</a>
+            <ul class="nav-links">
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="rooms.html" class="active">艙房介紹</a></li>
+                <li><a href="facilities.html">博物館與設施</a></li>
+                <li><a href="contact.html">聯絡我們</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">&#9776;</button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>艙房介紹</h1>
+        <p>體驗星際旅宿的未來生活</p>
+    </section>
+
+    <section class="rooms">
+        <div class="container">
+            <div class="room-card">
+                <div class="room-image room-explorer">
+                    <span class="room-badge">入門首選</span>
+                    <div class="room-icon">&#127769;</div>
+                </div>
+                <div class="room-info">
+                    <h3>低重力睡眠艙</h3>
+                    <p class="room-size">艙房空間：18平方公尺</p>
+                    <p class="room-description">體驗火星獨有的低重力睡眠環境，艙內模擬火星38%地球重力，讓您的身體在輕盈中得到前所未有的放鬆。極簡設計搭配柔和燈光，是疲憊旅人最佳的休憩選擇。</p>
+                    <ul class="room-amenities">
+                        <li>低重力模擬系統</li>
+                        <li>助眠聲波裝置</li>
+                        <li>個人AI助理</li>
+                        <li>太空淋浴系統</li>
+                        <li>氣候控制系統</li>
+                        <li>博物館通行證</li>
+                    </ul>
+                    <div class="room-price">
+                        <span class="price">MC 2,800</span>
+                        <span class="per-night">/ 每火星日</span>
+                    </div>
+                    <a href="contact.html" class="btn-secondary">預約艙房</a>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="room-image room-pioneer">
+                    <span class="room-badge">經典</span>
+                    <div class="room-icon">&#9878;</div>
+                </div>
+                <div class="room-info">
+                    <h3>執銀者標準艙</h3>
+                    <p class="room-size">艙房空間：28平方公尺</p>
+                    <p class="room-description">以早期火星開拓者的生活空間為靈感，「執銀者」象徵那些手持工具、親手打造新世界的先驅。艙內保留了工業風格的金屬質感，同時融入現代舒適設備。</p>
+                    <ul class="room-amenities">
+                        <li>工業風金屬設計</li>
+                        <li>雙人舒適床位</li>
+                        <li>專屬AI管家</li>
+                        <li>乾濕分離衛浴</li>
+                        <li>迷你工作站</li>
+                        <li>博物館通行證</li>
+                    </ul>
+                    <div class="room-price">
+                        <span class="price">MC 4,200</span>
+                        <span class="per-night">/ 每火星日</span>
+                    </div>
+                    <a href="contact.html" class="btn-secondary">預約艙房</a>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="room-image room-colony">
+                    <span class="room-badge">療癒推薦</span>
+                    <div class="room-icon">&#127759;</div>
+                </div>
+                <div class="room-info">
+                    <h3>地球記憶套房</h3>
+                    <p class="room-size">艙房空間：45平方公尺</p>
+                    <p class="room-description">為思鄉的旅人打造的療癒空間。360度環繞投影重現地球的藍天白雲、森林海洋，搭配地球氣味模擬系統，讓您在火星上也能擁抱故鄉的溫暖記憶。</p>
+                    <ul class="room-amenities">
+                        <li>360度地球景觀投影</li>
+                        <li>氣味模擬系統</li>
+                        <li>獨立起居空間</li>
+                        <li>地球音景播放</li>
+                        <li>豪華浴缸</li>
+                        <li>VIP博物館導覽</li>
+                    </ul>
+                    <div class="room-price">
+                        <span class="price">MC 6,800</span>
+                        <span class="per-night">/ 每火星日</span>
+                    </div>
+                    <a href="contact.html" class="btn-secondary">預約艙房</a>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="room-image room-red">
+                    <span class="room-badge">沉浸體驗</span>
+                    <div class="room-icon">&#128308;</div>
+                </div>
+                <div class="room-info">
+                    <h3>紅塵觀色房</h3>
+                    <p class="room-size">艙房空間：55平方公尺</p>
+                    <p class="room-description">「紅塵」取自火星獨有的紅色沙塵，「觀色」則是對這片異星大地的凝視與冥想。落地觀景窗直面火星荒原，讓您沉浸在紅色星球的壯麗與寂寥之中。</p>
+                    <ul class="room-amenities">
+                        <li>落地火星景觀窗</li>
+                        <li>冥想空間設計</li>
+                        <li>茶道體驗區</li>
+                        <li>環境音響系統</li>
+                        <li>私人露台</li>
+                        <li>專屬博物館導覽</li>
+                    </ul>
+                    <div class="room-price">
+                        <span class="price">MC 9,500</span>
+                        <span class="per-night">/ 每火星日</span>
+                    </div>
+                    <a href="contact.html" class="btn-secondary">預約艙房</a>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="room-image room-commander">
+                    <span class="room-badge">頂級奢華</span>
+                    <div class="room-icon">&#127895;</div>
+                </div>
+                <div class="room-info">
+                    <h3>火星神殿房</h3>
+                    <p class="room-size">艙房空間：120平方公尺</p>
+                    <p class="room-description">以古羅馬神話中的戰神Mars為靈感，打造如神殿般莊嚴宏偉的頂級套房。內部收藏珍貴火星文物，配備私人天文觀測台，是體驗火星極致尊榮的唯一選擇。</p>
+                    <ul class="room-amenities">
+                        <li>神殿式挑高設計</li>
+                        <li>私人天文觀測台</li>
+                        <li>珍稀文物收藏區</li>
+                        <li>頂級再生水療</li>
+                        <li>24小時專屬管家</li>
+                        <li>博物館館長私人導覽</li>
+                    </ul>
+                    <div class="room-price">
+                        <span class="price">MC 28,000</span>
+                        <span class="per-night">/ 每火星日</span>
+                    </div>
+                    <a href="contact.html" class="btn-secondary">預約艙房</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="room-note">
+        <div class="container">
+            <p><strong>注意事項：</strong>MC（Mars Credit）為火星通用貨幣，可於入住時以地球貨幣兌換。所有艙房均含早餐、博物館基本通行權與火星標準生命維持系統。</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>MARS HAVEN 火星驛站</h3>
+                <p>在星際移民的過渡時代，為人類保存記憶與希望</p>
+            </div>
+            <div class="footer-section">
+                <h4>聯絡資訊</h4>
+                <p>座標：火星赤道區 Elysium Planitia</p>
+                <p>地球聯絡站：台北市信義區星際大道1號</p>
+                <p>通訊頻道：mars@marshaven.space</p>
+            </div>
+            <div class="footer-section">
+                <h4>營運時間</h4>
+                <p>入住時間：火星標準時 15:00</p>
+                <p>退房時間：火星標準時 11:00</p>
+                <p>博物館導覽：每日 20:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2089 MARS HAVEN 火星驛站 | 人類文明的星際過渡站</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

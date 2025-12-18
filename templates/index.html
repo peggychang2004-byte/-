@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+
+{% block title %}MARS HAVEN 火星驛站 - 首頁{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <p class="hero-subtitle">WELCOME TO THE RED PLANET</p>
+        <h1>MARS HAVEN</h1>
+        <h2>火星驛站</h2>
+        <p class="hero-desc">在星際移民的過渡時代<br>一座融合博物館與旅宿的文明驛站</p>
+        <a href="/rooms" class="btn-primary">探索艙房</a>
+    </div>
+    <div class="scroll-indicator">
+        <span>向下探索</span>
+        <div class="scroll-arrow"></div>
+    </div>
+</section>
+
+<section class="origin">
+    <div class="container">
+        <div class="origin-content">
+            <div class="origin-text">
+                <p class="section-label">OUR ORIGIN</p>
+                <h2>起源故事</h2>
+                <p class="highlight-text">當地球資源逐漸耗竭，大規模移民計畫引發了前所未有的恐慌與擠兌。</p>
+                <p>在這個混亂的時代，人類需要的不僅是一張前往新世界的船票，更需要一個過渡的空間——一個能讓靈魂喘息、讓記憶沉澱的地方。</p>
+                <p>MARS HAVEN 火星驛站因此而生。我們不只是一間酒店，更是一座承載人類文明記憶的博物館，一個連接過去與未來的橋樑。</p>
+            </div>
+            <div class="origin-visual">
+                <div class="planet-container">
+                    <div class="mars-planet"></div>
+                    <div class="orbit orbit-1"></div>
+                    <div class="orbit orbit-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="concept">
+    <div class="container">
+        <p class="section-label">CORE CONCEPT</p>
+        <h2 class="section-title">核心理念</h2>
+        <div class="concept-grid">
+            <div class="concept-card">
+                <div class="concept-icon">&#128218;</div>
+                <h3>歷史敘事</h3>
+                <p>收藏人類登陸火星的珍貴文物，從第一艘登陸艙到地表碎片，每一件展品都訴說著勇氣與探索的故事。</p>
+            </div>
+            <div class="concept-card">
+                <div class="concept-icon">&#127912;</div>
+                <h3>文化展示</h3>
+                <p>透過AI藝術品與互動展區，展現人類跨越星際的創造力，讓文化在新世界延續綻放。</p>
+            </div>
+            <div class="concept-card">
+                <div class="concept-icon">&#128302;</div>
+                <h3>未來想像</h3>
+                <p>在這裡，旅客不只是過客，更是見證人類文明新篇章的一份子，共同想像與創造未來。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="museum-preview">
+    <div class="container">
+        <div class="museum-content">
+            <div class="museum-text">
+                <p class="section-label">MARS MUSEUM</p>
+                <h2>火星博物館</h2>
+                <p>位於酒店核心區域的火星博物館，收藏了人類火星探索史上最珍貴的文物與藝術品。</p>
+                <ul class="museum-highlights">
+                    <li><span class="highlight-dot"></span>第一艘火星登陸艙原件</li>
+                    <li><span class="highlight-dot"></span>火星地表碎片與岩石樣本</li>
+                    <li><span class="highlight-dot"></span>地表採樣機與探測設備</li>
+                    <li><span class="highlight-dot"></span>AI生成藝術品特展區</li>
+                </ul>
+                <div class="night-tour">
+                    <h4>&#127769; 夜間AI導覽體驗</h4>
+                    <p>每晚20:00，由先進AI導覽系統帶領旅客穿越時空，沉浸式體驗人類火星開拓的完整歷程。</p>
+                </div>
+                <a href="/facilities" class="btn-secondary">探索博物館</a>
+            </div>
+            <div class="museum-visual">
+                <div class="artifact-display">
+                    <div class="artifact artifact-1"></div>
+                    <div class="artifact artifact-2"></div>
+                    <div class="artifact artifact-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number">2089</span>
+                <span class="stat-label">創立年份</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">珍貴館藏</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">12,000+</span>
+                <span class="stat-label">星際旅客</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">∞</span>
+                <span class="stat-label">未來可能</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2>準備踏上火星之旅了嗎？</h2>
+        <p>在文明的過渡時刻，讓我們成為您的驛站</p>
+        <a href="/contact" class="btn-primary">預約體驗</a>
+    </div>
+</section>
+{% endblock %}

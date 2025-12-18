@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}MARS HAVEN 火星驛站{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="logo">MARS HAVEN</a>
+            <ul class="nav-links">
+                <li><a href="/">首頁</a></li>
+                <li><a href="/rooms">艙房介紹</a></li>
+                <li><a href="/facilities">博物館與設施</a></li>
+                <li><a href="/contact">聯絡我們</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>MARS HAVEN 火星驛站</h3>
+                <p>在星際移民的過渡時代，為人類保存記憶與希望</p>
+            </div>
+            <div class="footer-section">
+                <h4>聯絡資訊</h4>
+                <p>座標：火星赤道區 Elysium Planitia</p>
+                <p>地球聯絡站：台北市信義區星際大道1號</p>
+                <p>通訊頻道：mars@marshaven.space</p>
+            </div>
+            <div class="footer-section">
+                <h4>營運時間</h4>
+                <p>入住時間：火星標準時 15:00</p>
+                <p>退房時間：火星標準時 11:00</p>
+                <p>博物館導覽：每日 20:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2089 MARS HAVEN 火星驛站 | 人類文明的星際過渡站</p>
+        </div>
+    </footer>
+</body>
+</html>
